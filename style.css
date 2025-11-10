@@ -1,0 +1,96 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+main {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	font-family: "Lexend Deca";
+	width: 20%;
+	position: relative;
+}
+.page1 {
+	display: flex;
+	justify-content: center;
+	align-items: start;
+	background-color: #e28625;
+	padding: 40px;
+	flex-direction: column;
+	border-top-left-radius: 8px;
+	border-top-right-radius: 8px;
+	width: max-content;
+}
+.page2 {
+	display: flex;
+	justify-content: center;
+	align-items: start;
+	flex-direction: column;
+	background-color: #006971;
+	padding: 40px;
+	width: max-content;
+}
+.page3 {
+	display: flex;
+	justify-content: center;
+	align-items: start;
+	flex-direction: column;
+	background-color: #004140;
+	padding: 40px;
+	border-bottom-left-radius: 8px;
+	border-bottom-right-radius: 8px;
+	width: max-content;
+}
+.learn1 {
+	background-color: #f2f2f2;
+	border-radius: 25px;
+	padding: 10px 20px;
+	color: #e28625;
+}
+.learn2 {
+	background-color: #f2f2f2;
+	border-radius: 25px;
+	padding: 10px 20px;
+	color: #006971;
+}
+.learn3 {
+	background-color: #f2f2f2;
+	border-radius: 25px;
+	padding: 10px 20px;
+	color: #004140;
+}
+.p2 {
+	width: 85%;
+	color: white;
+	font-weight: 400;
+	opacity: 75%;
+}
+.hh {
+	color: white;
+	font-family: "Big Shoulders";
+	font-size: 40px;
+	font-weight: 500;
+}
+button {
+	border: none;
+	font-family: "Lexend Deca";
+}
+.v1 {
+	position: absolute;
+	top: 8px;
+	left: 20px;
+}
+.ovl {
+	position: relative;
+}
+.voitureov {
+	position: relative;
+}
+@media screen and (min-width: 327px) {
+	main {
+		flex-direction: row;
+	}
+}
